@@ -21,7 +21,7 @@ We do not use cs-test.csv because its target answers are not available to evalua
  
 ## Folders and organization
 ```
-give_me_some_credit/
+M1_Risk_Scoring/
 │
 ├── data/
 │   ├── raw/
