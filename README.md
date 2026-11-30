@@ -7,8 +7,8 @@ The insights from this analysis show how a bank could use data to **reduce credi
  
 ## Team members
 *   **Yisha Han**: Introduction & Dataset
-*   **Ghita**: Data Cleaning & Preprocessing
-*   **Nino**: Descriptive Statistics
+*   **Ghita Benjelloun Zahr**: Data Cleaning & Preprocessing
+*   **Nino Baindurashvili**: Descriptive Statistics
 *   **Leyao Huang**: EDA & Statistical Analysis
 *   **[Alan Guimont](https://github.com/alanguimont-lab)**: Risk Scoring & Conclusion
 
